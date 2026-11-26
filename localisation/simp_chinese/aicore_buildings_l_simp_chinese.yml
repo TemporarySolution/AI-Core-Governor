@@ -1,0 +1,29 @@
+﻿l_simp_chinese:
+    building_planetary_node_center_gamma:0 "行星伽马核心中心"
+    building_planetary_node_center_gamma_dummy:0 "行星伽马核心中心"
+    building_planetary_node_center_bait_gamma:0 "行星伽马核心中心"
+
+    building_planetary_node_center_beta:0 "行星贝塔核心中心"
+    building_planetary_node_center_beta_dummy:0 "行星贝塔核心中心"
+    building_planetary_node_center_bait_beta:0 "行星贝塔核心中心"
+
+    building_planetary_node_center_alpha:0 "行星阿尔法核心中心"
+    building_planetary_node_center_alpha_dummy:0 "行星阿尔法核心中心"
+    building_planetary_node_center_bait_alpha:0 "行星阿尔法核心中心"
+
+    building_planetary_node_center_alpha_machine:0 "行星阿尔法核心中心"
+    building_planetary_node_center_alpha_machine_dummy:0 "行星阿尔法核心中心"
+    building_planetary_node_center_bait_alpha_machine:0 "行星阿尔法核心中心"
+
+
+    building_planetary_node_center_gamma_dummy_desc:0 "一个强大的人工智能核心，负责监督整个星球的生产和管理，不幸的公民不知道它的控制。伽马级别是区域时代人工智能协议下被认为真正智能的最低级别核心。"
+    building_planetary_node_center_gamma_desc:0 "一个强大的人工智能核心，负责监督整个星球的生产和管理，不幸的公民不知道它的控制。伽马级别是区域时代人工智能协议下被认为真正智能的最低级别核心。"
+
+    building_planetary_node_center_beta_dummy_desc:0 "一个强大的人工智能核心，负责监督整个星球的生产和管理，不幸的公民不知道它的控制。给定匿名通信协议，贝塔级人工智能核心可以很容易地被认为是人类，如果执行给定任务需要欺骗，它会很容易地撒谎。"
+    building_planetary_node_center_beta_desc:0 "一个强大的人工智能核心，负责监督整个星球的生产和管理，不幸的公民不知道它的控制。给定匿名通信协议，贝塔级人工智能核心可以很容易地被认为是人类，如果执行给定任务需要欺骗，它会很容易地撒谎。"
+
+    building_planetary_node_center_alpha_machine_dummy_desc:0 "一个强大的人工智能核心，负责监督整个星球的生产和管理，不幸的公民不知道它的控制。\n§R阿尔法级人工智能核心能够胜任任何任务。§!"
+    building_planetary_node_center_alpha_desc:0 "一个强大的人工智能核心，负责监督整个星球的生产和管理，不幸的公民不知道它的控制。\n§R阿尔法级人工智能核心能够胜任任何任务。§!"
+
+    building_planetary_node_center_alpha_machine_desc:0 "一个强大的人工智能核心，负责监督整个星球的生产和管理，不幸的公民不知道它的控制。\n§R阿尔法级人工智能核心能够胜任任何任务。§!"
+    building_planetary_node_center_alpha_desc:0 "一个强大的人工智能核心，负责监督整个星球的生产和管理，不幸的公民不知道它的控制。\n§R阿尔法级人工智能核心能够胜任任何任务。§!"

@@ -1,0 +1,11 @@
+portraits = {	
+	contingency_robot_1	= {	entity =  "contingency_robot_1_entity" clothes_selector = "no_texture" hair_selector = "no_texture" 
+		greeting_sound = "robot_human_greetings"
+				}
+	contingency_robot_2	= {	entity =  "contingency_robot_2_entity" clothes_selector = "no_texture" hair_selector = "no_texture" 
+		greeting_sound = "robot_human_greetings"
+				}
+	contingency_robot_3	= {	entity =  "contingency_robot_3_entity" clothes_selector = "no_texture" hair_selector = "no_texture" 
+					greeting_sound = "robot_human_greetings"
+				}
+}

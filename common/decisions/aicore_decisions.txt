@@ -1,0 +1,249 @@
+decision_aicore_upgrade_beta = {
+	owned_planets_only = yes
+	icon = decision_aicore_upgrade_beta
+	enactment_time = 90
+	resources = {
+		category = decisions
+		cost = {
+			influence = 15
+			alloys = 100
+			minerals = 500
+		}
+	}
+
+	potential = {
+		has_building = 	building_planetary_node_center_gamma
+	}
+	allow = {
+		has_building = 	building_planetary_node_center_gamma
+		owner = {
+			has_technology = tech_self_aware_logic
+			NOT = { has_policy_flag = ai_outlawed }
+			hidden_trigger = { 
+				OR = {
+					is_ai = no
+					OR = {
+						has_ethic = ethic_materialist 
+						has_ethic = ethic_fanatic_materialist 
+						is_machine_empire = yes
+						AND = {
+							NOT = { has_ethic = ethic_spiritualist }
+							NOT = { has_ethic = ethic_fanatic_spiritualist }
+							has_ethic = ethic_authoritarian  #Hegemony usually make AI outlawed...
+						}
+						AND = {
+							NOT = { has_ethic = ethic_spiritualist }
+							NOT = { has_ethic = ethic_fanatic_spiritualist }
+							has_ethic = ethic_fanatic_authoritarian  #...but if they don't...
+						}
+					}
+				}
+			}
+		}
+	}
+
+	effect = {
+		custom_tooltip = decision_aicore_upgrade_beta_effect_desc
+		hidden_effect = {
+			remove_planet_flag = governed_by_core
+			leader = {
+				if ={
+					limit = {
+						has_trait = leader_trait_aicore_gamma
+					}
+					kill_leader = {
+						show_notification = no
+					}
+				}
+			}
+
+			remove_building = building_planetary_node_center_gamma
+			add_building = building_planetary_node_center_beta
+
+			set_planet_flag = governed_by_core
+			save_event_target_as = aicore_planetary_governing_node_planet
+			owner = {
+				country_create_aicore_planetary_governing_node_beta = yes
+				country_event = {
+					id = aicore.20
+				}
+			}
+		}
+	}
+
+	ai_weight = {
+		weight = 1
+		modifier = {
+			factor = 0
+			num_pops < 20
+		}
+	}
+}
+
+decision_aicore_upgrade_alpha = {
+	owned_planets_only = yes
+	icon = decision_aicore_upgrade_alpha
+	enactment_time = 90
+	resources = {
+		category = decisions
+		cost = {
+			influence = 25
+			alloys = 150
+			minerals = 500
+		}
+	}
+
+	potential = {
+		has_building = 	building_planetary_node_center_beta
+	}
+	allow = {
+		has_building = 	building_planetary_node_center_beta
+		owner = {
+			OR = {
+				has_technology = tech_sapient_ai
+				has_technology = tech_positronic_implants
+			}
+			NOT = { has_policy_flag = ai_outlawed }
+			hidden_trigger = { 
+				OR = {
+					is_ai = no
+					AND = {
+						OR = {
+							has_ethic = ethic_materialist 
+							has_ethic = ethic_fanatic_materialist
+							is_machine_empire = yes
+						}
+						NOT = { has_building = 	building_planetary_node_center_gamma_dummy }
+						NOT = { has_building = 	building_planetary_node_center_beta_dummy }
+						NOT = { has_building = 	building_planetary_node_center_alpha_dummy }
+						NOT = { has_building = 	building_planetary_node_center_alpha_machine_dummy }
+					}
+				}
+			}
+		}
+	}
+
+	effect = {
+		custom_tooltip = decision_aicore_upgrade_alpha_effect_desc
+		hidden_effect = {
+			remove_planet_flag = governed_by_core
+			leader = {
+				if ={
+					limit = {
+						has_trait = leader_trait_aicore_beta
+					}
+					kill_leader = {
+						show_notification = no
+					}
+				}
+			}
+
+			remove_building = building_planetary_node_center_beta
+			if = {
+				limit = { owner = { is_machine_empire = yes } }
+				add_building = building_planetary_node_center_alpha_machine
+			}
+			if = {
+				limit = { owner = { is_machine_empire = no } }
+				add_building = building_planetary_node_center_alpha
+			}
+			set_planet_flag = governed_by_core
+			save_event_target_as = aicore_planetary_governing_node_planet
+			owner = {
+				country_create_aicore_planetary_governing_node_alpha = yes
+				country_event = {
+					id = aicore.30
+				}
+			}
+		}
+	}
+
+	ai_weight = {
+		weight = 1
+		modifier = {
+			factor = 0
+			num_pops < 20
+		}
+	}
+}
+
+decision_aicore_inbuilt_core = {
+
+	owned_planets_only = yes
+	icon = decision_aicore_inbuilt_core
+	enactment_time = 720
+	resources = {
+		category = decisions
+		cost = {
+			influence = 100
+			alloys = 200
+			minerals = 300
+		}
+	}
+
+	potential = {
+		OR = {
+			has_building = 	building_planetary_node_center_alpha_machine
+			has_building = 	building_planetary_node_center_alpha
+			has_building = 	building_planetary_node_center_beta
+			has_building = 	building_planetary_node_center_gamma
+		}
+	}
+	allow = {
+	#	has_building = 	building_planetary_node_center_beta
+		owner = {
+	#		OR = {
+	#			has_technology = tech_sapient_ai
+	#			has_technology = tech_positronic_implants
+	#		}
+			NOT = { has_policy_flag = ai_outlawed }
+			hidden_trigger = { 
+				OR = {
+					is_ai = no
+					AND = {
+						OR = {
+							has_ethic = ethic_materialist 
+							has_ethic = ethic_fanatic_materialist
+							is_machine_empire = yes
+						}
+						NOT = { has_building = 	building_planetary_node_center_gamma_dummy }
+						NOT = { has_building = 	building_planetary_node_center_beta_dummy }
+						NOT = { has_building = 	building_planetary_node_center_alpha_dummy }
+						NOT = { has_building = 	building_planetary_node_center_alpha_machine_dummy }
+					}
+				}
+			}
+		}
+	}
+
+	effect = {
+		custom_tooltip = decision_aicore_inbuilt_core_effect_desc
+		hidden_effect = {
+			if = {
+				limit = { 
+					OR = {
+						has_building = building_planetary_node_center_alpha
+						has_building = building_planetary_node_center_alpha_machine
+					}
+				}
+				remove_building = building_planetary_node_center_alpha
+				remove_building = building_planetary_node_center_alpha_machine
+				add_deposit = d_aicore_chamber
+			}
+			if = {
+				limit = { has_building = building_planetary_node_center_beta }
+				remove_building = building_planetary_node_center_beta
+				add_deposit = d_aicore_chamber
+			}
+			if = {
+				limit = { has_building = building_planetary_node_center_gamma }
+				remove_building = building_planetary_node_center_gamma
+				add_deposit = d_aicore_chamber
+			}
+		}
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}

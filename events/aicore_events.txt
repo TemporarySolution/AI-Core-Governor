@@ -1,0 +1,504 @@
+# events\aicore_events.txt
+namespace = aicore
+###################################### GAMMA ######################################
+country_event = { # Recruit node,
+	id = aicore.10
+	title = "aicore.1.name"
+	desc = "aicore.1.desc"
+	show_sound = par_portrait_01
+	is_triggered_only = yes
+
+	picture = GFX_leader_recruitment_bg_renowned
+	auto_opens = yes
+
+	event_window_type = leader_recruit
+
+	immediate = {
+		event_target:aicore_planetary_governing_node = {
+			exile_leader_as = aicore_planetary_governing_node
+			set_leader_flag = is_in_recruit_window
+		}
+
+	}
+
+	picture_event_data = {
+		portrait = event_target:aicore_planetary_governing_node
+		room = machine_room
+		planet_background = event_target:aicore_planetary_governing_node_planet
+	}
+
+	location = event_target:aicore_planetary_governing_node_planet
+
+	option = {
+		name = DISMISS
+		tag = dismiss_leader
+		custom_tooltip = aicore_planetary_dismiss
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				kill_leader = { show_notification = no }
+			}
+
+			event_target:aicore_planetary_governing_node_planet = {
+				remove_building = building_planetary_node_center_gamma
+			}
+		}
+		ai_chance = {
+ 			factor = 0
+		}
+	}
+
+	option = {
+		name = AICORE_NODE
+		tag = hire_leader
+		custom_tooltip = aicore_finish_fragmenting_node
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node_planet = {
+				assign_leader = event_target:aicore_planetary_governing_node
+			}
+			event_target:aicore_planetary_governing_node = {
+				set_owner = event_target:aicore_planetary_governing_node_planet.owner
+				set_cooldown = 360000
+				remove_leader_flag = is_in_recruit_window
+				set_name = {
+					key = "aicore_planetary_governing_node"
+					variable_string = "\\[aicore_planetary_governing_node_planet\\]"
+				}
+				change_leader_portrait=contingency_big_1
+			}
+		}
+		ai_chance = {
+ 			factor = 100
+		}		
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_COMMANDER
+		response_text = "aicore.1.desc"
+		is_dialog_only = yes
+		event_target:aicore_planetary_governing_node = {
+			remove_all_traits = yes
+			generate_core = { CLASS = commander CORE = gamma}
+			
+		}
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_OFFICIAL
+		response_text = "aicore.1.desc"
+		is_dialog_only = yes
+		event_target:aicore_planetary_governing_node = {
+			generate_core = { CLASS = official CORE = gamma }
+		}
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_SCIENTIST
+		response_text = "aicore.1.desc"
+		is_dialog_only = yes
+		event_target:aicore_planetary_governing_node = {
+			generate_core = { CLASS = scientist CORE = gamma }
+		}
+	}
+}
+###################################### BETA ######################################
+country_event = { # Recruit node,
+	id = aicore.20
+	title = "aicore.2.name"
+	desc = "aicore.2.desc"
+	show_sound = par_portrait_01
+	is_triggered_only = yes
+
+	picture = GFX_leader_recruitment_bg_renowned
+	auto_opens = yes
+
+	event_window_type = leader_recruit
+
+	immediate = {
+		event_target:aicore_planetary_governing_node = {
+			exile_leader_as = aicore_planetary_governing_node
+			set_leader_flag = is_in_recruit_window
+		}
+
+	}
+
+	picture_event_data = {
+		portrait = event_target:aicore_planetary_governing_node
+		room = machine_room
+		planet_background = event_target:aicore_planetary_governing_node_planet
+	}
+
+	location = event_target:aicore_planetary_governing_node_planet
+
+	option = {
+		name = DISMISS
+		tag = dismiss_leader
+		custom_tooltip = aicore_planetary_dismiss
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				kill_leader = { show_notification = no }
+			}
+
+			event_target:aicore_planetary_governing_node_planet = {
+				remove_building = building_planetary_node_center_beta
+			}
+		}
+		ai_chance = {
+ 			factor = 0
+		}
+	}
+
+	option = {
+		name = AICORE_NODE
+		tag = hire_leader
+		custom_tooltip = aicore_finish_fragmenting_node
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node_planet = {
+				assign_leader = event_target:aicore_planetary_governing_node
+			}
+			event_target:aicore_planetary_governing_node = {
+				set_owner = event_target:aicore_planetary_governing_node_planet.owner
+				set_cooldown = 360000
+				remove_leader_flag = is_in_recruit_window
+				set_name = {
+					key = "aicore_planetary_governing_node"
+					variable_string = "\\[aicore_planetary_governing_node_planet\\]"
+				}
+				change_leader_portrait=contingency_big_3
+			}
+		}
+		ai_chance = {
+ 			factor = 100
+		}
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_COMMANDER
+		response_text = "aicore.2.desc"
+		is_dialog_only = yes
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				remove_all_traits = yes
+				generate_core = { CLASS = commander CORE = beta}
+			}
+		}
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_OFFICIAL
+		response_text = "aicore.2.desc"
+		is_dialog_only = yes
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				generate_core = { CLASS = official CORE = beta }
+			}
+		}
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_SCIENTIST
+		response_text = "aicore.2.desc"
+		is_dialog_only = yes
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				generate_core = { CLASS = scientist CORE = beta }
+			}
+		}
+	}
+}
+###################################### ALPHA ######################################
+country_event = { # Recruit node,
+	id = aicore.30
+	title = "aicore.3.name"
+	desc = "aicore.3.desc"
+	show_sound = par_portrait_01
+	is_triggered_only = yes
+
+	picture = GFX_leader_recruitment_bg_renowned
+	auto_opens = yes
+
+	event_window_type = leader_recruit
+
+	immediate = {
+		event_target:aicore_planetary_governing_node = {
+			exile_leader_as = aicore_planetary_governing_node
+			set_leader_flag = is_in_recruit_window
+		}
+
+	}
+
+	picture_event_data = {
+		portrait = event_target:aicore_planetary_governing_node
+		room = machine_room
+		planet_background = event_target:aicore_planetary_governing_node_planet
+	}
+
+	location = event_target:aicore_planetary_governing_node_planet
+
+	option = {
+		name = DISMISS
+		tag = dismiss_leader
+		custom_tooltip = aicore_planetary_dismiss
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				kill_leader = { show_notification = no }
+			}
+
+			event_target:aicore_planetary_governing_node_planet = {
+				remove_building = building_planetary_node_center_alpha
+			}
+		}
+		ai_chance = {
+ 			factor = 0
+		}
+	}
+
+	option = {
+		name = AICORE_NODE
+		tag = hire_leader
+		custom_tooltip = aicore_finish_fragmenting_node
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node_planet = {
+				assign_leader = event_target:aicore_planetary_governing_node
+			}
+			event_target:aicore_planetary_governing_node = {
+				set_owner = event_target:aicore_planetary_governing_node_planet.owner
+				set_cooldown = 360000
+				remove_leader_flag = is_in_recruit_window
+				set_name = {
+					key = "aicore_planetary_governing_node"
+					variable_string = "\\[aicore_planetary_governing_node_planet\\]"
+				}
+				change_leader_portrait=contingency_big_2
+			}
+		}
+		ai_chance = {
+ 			factor = 100
+		}
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_COMMANDER
+		response_text = "aicore.3.desc"
+		is_dialog_only = yes
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				remove_all_traits = yes
+				generate_core = { CLASS = commander CORE = alpha}
+			}
+		}
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_OFFICIAL
+		response_text = "aicore.3.desc"
+		is_dialog_only = yes
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				generate_core = { CLASS = official CORE = alpha }
+			}
+		}
+	}
+	option = {
+		name = AICORE_NODE_TYPE_CHANGE_SCIENTIST
+		response_text = "aicore.3.desc"
+		is_dialog_only = yes
+		hidden_effect = {
+			event_target:aicore_planetary_governing_node = {
+				generate_core = { CLASS = scientist CORE = alpha }
+			}
+		}
+	}
+}
+
+###################################### LEADERS ######################################
+
+# This = Planet scope
+# From = Country scope (new owner)
+# FromFrom = Country scope (previous owner, if any)
+planet_event = { #Spawn Gamma leader for recently transfered planet
+	id = aicore.11
+	days = 2
+	hide_window = yes
+
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_building = building_planetary_node_center_gamma_dummy
+			has_building = building_planetary_node_center_gamma
+		}
+	}
+
+	immediate = {
+		save_event_target_as = aicore_planetary_governing_node_planet
+		if = {
+			limit = {
+				NOT = { leader = exists }
+			}
+			owner = {
+				country_create_aicore_planetary_governing_node_gamma = yes
+				event_target:aicore_planetary_governing_node_planet = {
+					assign_leader = event_target:aicore_planetary_governing_node
+				}
+				event_target:aicore_planetary_governing_node = {
+					set_owner = event_target:aicore_planetary_governing_node_planet.owner
+					set_cooldown = 360000
+					remove_leader_flag = is_in_recruit_window
+					set_name = {
+						key = "aicore_planetary_governing_node"
+						variable_string = "\\[aicore_planetary_governing_node_planet\\]"
+					}
+					change_leader_portrait=contingency_big_1
+				}
+			}	
+		}
+	} 
+}	
+
+
+planet_event = { #Spawn Beta leader for recently transfered planet
+	id = aicore.21
+	days = 2
+	hide_window = yes
+
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_building = building_planetary_node_center_beta_dummy
+			has_building = building_planetary_node_center_beta
+		}
+	}
+
+	immediate = {
+		save_event_target_as = aicore_planetary_governing_node_planet
+		if = {
+			limit = {
+				NOT = { leader = exists }
+			}
+			owner = {
+				country_create_aicore_planetary_governing_node_beta = yes
+				event_target:aicore_planetary_governing_node_planet = {
+					assign_leader = event_target:aicore_planetary_governing_node
+				}
+				event_target:aicore_planetary_governing_node = {
+					set_owner = event_target:aicore_planetary_governing_node_planet.owner
+					set_cooldown = 360000
+					remove_leader_flag = is_in_recruit_window
+					set_name = {
+						key = "aicore_planetary_governing_node"
+						variable_string = "\\[aicore_planetary_governing_node_planet\\]"
+					}
+					change_leader_portrait=contingency_big_3
+				}
+			}	
+		}
+	} 
+}	
+
+planet_event = { #Spawn Alpha leader for recently transfered planet
+	id = aicore.31
+	days = 2
+	hide_window = yes
+
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_building = building_planetary_node_center_alpha_machine_dummy
+			has_building = building_planetary_node_center_alpha_machine
+			has_building = building_planetary_node_center_alpha_dummy
+			has_building = building_planetary_node_center_alpha
+		}
+	}
+	
+	immediate = {
+		save_event_target_as = aicore_planetary_governing_node_planet
+		if = {
+			limit = {
+				NOT = { leader = exists }
+			}
+			owner = {
+				country_create_aicore_planetary_governing_node_alpha = yes
+				event_target:aicore_planetary_governing_node_planet = {
+					assign_leader = event_target:aicore_planetary_governing_node
+				}
+				event_target:aicore_planetary_governing_node = {
+					set_owner = event_target:aicore_planetary_governing_node_planet.owner
+					set_cooldown = 360000
+					remove_leader_flag = is_in_recruit_window
+					set_name = {
+						key = "aicore_planetary_governing_node"
+						variable_string = "\\[aicore_planetary_governing_node_planet\\]"
+					}
+					change_leader_portrait=contingency_big_2
+				}
+			}	
+		}
+	} 
+}	
+
+country_event = { #Remove Core leaders without planet/node
+	id = aicore.01
+	days = 2
+	hide_window = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		every_country = {
+			limit = { is_country_type = default }
+			every_owned_leader = {
+				limit = {
+					is_idle = yes
+					OR = {
+						has_trait = leader_trait_aicore_gamma
+						has_trait = leader_trait_aicore_beta
+						has_trait = leader_trait_aicore_alpha
+					}
+					NOT = { has_leader_flag = is_in_recruit_window}
+				}
+				kill_leader = {
+					show_notification = no
+				}
+			} 
+		}
+	}
+}
+
+country_event = { #Remove Core leaders without planet/node
+	id = aicore.02
+	days = 30
+	hide_window = yes
+
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_policy_flag = ai_outlawed
+			is_hive_empire = yes
+		}
+		any_owned_leader = {
+			OR = {
+				has_trait = leader_trait_aicore_gamma
+				has_trait = leader_trait_aicore_beta
+				has_trait = leader_trait_aicore_alpha
+			}
+		}
+	}
+	immediate = {
+		every_owned_leader = {
+			if = {
+				limit = { 
+					OR = {
+						has_trait = leader_trait_aicore_gamma
+						has_trait = leader_trait_aicore_beta
+						has_trait = leader_trait_aicore_alpha
+					}
+				}
+				kill_leader = { show_notification = no }
+			}
+		}
+	}
+
+}
+
+
+
+
+#assign_leader
+#kill_leader
+#every_owned_leader = { limit = { <triggers> } <effects> }   #Country scope
+#is_idle					# whether the leader is assigned to a task

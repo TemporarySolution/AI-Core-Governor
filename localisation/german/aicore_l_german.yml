@@ -1,0 +1,21 @@
+﻿l_german:
+
+
+    decision_aicore_upgrade_beta: "Install Beta Core"
+    decision_aicore_upgrade_beta_desc: "Install a Beta Core instead of the Gamma Core"
+    decision_aicore_upgrade_beta_effect_desc: "£building£ §Y$building_planetary_node_center_gamma$§! is replaced with:£building£ §Y$building_planetary_node_center_beta$§!"
+
+
+    decision_aicore_upgrade_alpha: "Install Alpha Core"
+    decision_aicore_upgrade_alpha_desc: "Install an Alpha Core instead of the Beta Core"
+    decision_aicore_upgrade_alpha_effect_desc: "£building£ §Y$building_planetary_node_center_beta$§! is replaced with:£building£ §Y$building_planetary_node_center_alpha$§!"
+
+
+    decision_aicore_inbuilt_core: "Integrate AI Core"
+    decision_aicore_inbuilt_core_desc: "Integrate current AI Core as §RPERMANENT§! governor of the planet."
+    decision_aicore_inbuilt_core_effect_desc: "£building£ §Y$building_planetary_node_center_beta$§! is replaced with: §Y$d_aicore_chamber$ Blocker§!."
+
+
+    d_aicore_chamber: "AI Core Chamber"
+    d_aicore_chamber_desc: "This sub-surface complex houses a fully autonomous cognitive core. Directly interfaced with planetary control systems, the AI optimizes development without the need for external oversight.\n\nFew know what's really sealed beneath the surface."
+

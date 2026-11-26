@@ -1,0 +1,5 @@
+portraits = {
+	contingency_big_1	= {	entity = "contingency_portrait_1_entity" clothes_selector = "no_texture" hair_selector = "no_texture" }
+	contingency_big_2	= {	entity = "contingency_portrait_2_entity" clothes_selector = "no_texture" hair_selector = "no_texture" }
+	contingency_big_3	= {	entity = "contingency_portrait_3_entity" clothes_selector = "no_texture" hair_selector = "no_texture" }
+}	

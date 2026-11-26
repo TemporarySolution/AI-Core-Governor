@@ -1,0 +1,31 @@
+﻿l_russian:
+
+
+    decision_aicore_upgrade_beta: "Установить Бета-Ядро"
+    decision_aicore_upgrade_beta_desc: "Установить Бета-Ядро вместо Гамма-Ядра"
+    decision_aicore_upgrade_beta_effect_desc: "£building£ §Y$building_planetary_node_center_gamma$§! заменяется на:£building£ §Y$building_planetary_node_center_beta$§!"
+
+
+    decision_aicore_upgrade_alpha: "Установить Альфа-Ядро"
+    decision_aicore_upgrade_alpha_desc: "Установить Альфа-Ядро вместо Бета-Ядра"
+    decision_aicore_upgrade_alpha_effect_desc: "£building£ §Y$building_planetary_node_center_beta$§! заменяется на:£building£ §Y$building_planetary_node_center_alpha$§!"
+
+
+    decision_aicore_inbuilt_core: "Встроить Ядро ИИ"
+    decision_aicore_inbuilt_core_desc: "Встроить текущее Ядро ИИ как §RПОСТОЯННОГО§! губернатора планеты."
+    decision_aicore_inbuilt_core_effect_desc: "£building£ §Y$building_planetary_node_center_beta$§! будет заменён на §YПланетарное свойство: $d_aicore_chamber$§!."
+
+
+    d_aicore_chamber: "Камера Ядра ИИ"
+    d_aicore_chamber_desc: "Этот подземный комплекс содержит полностью автономное ядро ИИ. Непосредственно подключённое к системам управления планетой, оно оптимизирует её развитие без необходимости внешнего надзора.\n\nМало кто знает, что на самом деле скрыто под поверхностью."
+
+
+
+   #concept_leader_trait_aicore_gamma: "$leader_trait_aicore_gamma$"
+   #concept_leader_trait_aicore_gamma_desc: "§R$leader_trait_aicore_gamma$§! \n Снижает содержание прфоессий £job_foundry£ §Y$job_foundrёy$§! и £job_artisan£ §Y$job_artisan$§!.\n Снижает £empire_sprawl£ $EMPIRE_SIZE$ от £district£ §Yрайонов§! на планетеё.\n\n§L$leader_trait_aicore_gamma_desc$§!"
+
+    #concept_planetary_node_center_gamma: "£building£ §Y$building_planetary_node_center_gamma$§! \n - Создаёт на планете лидера губернатора, обладающего уникальным навыком: ['concept_leader_trait_aicore_gamma'] \n\n§L$building_planetary_node_center_gamma_desc$§!"
+    #concept_planetary_node_center_gamma_desc: "$building_planetary_node_center_gamma$ \n - Создаёт на планете лидера губернатора, обладающего уникальным навыком: ['concept_trait_aicore_gamma', $leader_trait_aicore_gamma$] \n\n§L$building_planetary_node_center_gamma_desc$§!" 
+
+
+    #decision_aicore_upgrade_beta_effect_desc: "['concept_planetary_node_center_gamma', £building£ $building_planetary_node_center_gamma$] заменяются на:['concept_planetary_node_center_beta', £building£ $building_planetary_node_center_beta$]"

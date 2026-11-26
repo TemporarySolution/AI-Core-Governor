@@ -1,0 +1,16 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_leader_trait_aicore_alpha"
+		texturefile = "gfx/interface/icons/traits/leader_trait_icons/aicore_alpha.dds"
+		}
+
+	spriteType = {
+		name = "GFX_leader_trait_aicore_gamma"
+		texturefile = "gfx/interface/icons/traits/leader_trait_icons/aicore_gamma.dds"
+		}
+
+	spriteType = {
+		name = "GFX_leader_trait_aicore_beta"
+		texturefile = "gfx/interface/icons/traits/leader_trait_icons/aicore_beta.dds"
+		}
+}

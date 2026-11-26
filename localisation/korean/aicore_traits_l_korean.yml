@@ -1,0 +1,9 @@
+﻿l_korean:
+    leader_trait_aicore_gamma: "Gamma Core"
+    leader_trait_aicore_gamma_desc: "A gamma-level AI core is capable of supporting most human endeavors, making up for a lack of creativity and problem-solving ability with prodigous computational prowess. Assigning a gamma to aid human overseers in administering a colony-wide industry brings significant benefits."
+    leader_trait_aicore_beta: "Beta Core"
+    leader_trait_aicore_beta_desc: "A beta-level AI core is capable of ably supporting most human endeavors, matching not-quite-human performance with its prodigous computational ability. Assigning a beta to aid human overseers in administering a colony-wide industry brings significant benefits."
+    leader_trait_aicore_alpha: "Alpha Core"
+    leader_trait_aicore_alpha_desc: "An alpha-level AI core is capable of excelling at any task. Assigning one to run a colony-wide industry brings benefits well beyond the capacity of human leadership, and there are even rumors of alpha cores surreptitiously assigned to govern entire worlds."
+
+    AICORE_RESEARCH_TOOLTIP: "£physics£ £society£ £engineering£ Research from  £job_researcher£ [GetResearcherPlural] : §G+1§! "

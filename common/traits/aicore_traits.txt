@@ -1,0 +1,433 @@
+################  GAMMA CORE  ################
+
+leader_trait_aicore_gamma = {
+	immortal_leaders = yes
+	leader_trait_type = common
+	cost = 0
+	force_councilor_trait = no
+	inline_script = {
+		script = trait/icon
+		CLASS = leader
+		ICON = "GFX_leader_trait_aicore_gamma"
+		RARITY = common
+		COUNCIL = no
+		TIER = none
+	}
+
+	triggered_self_modifier = {
+		leader_trait_selection_options_add = 2
+	}
+################  TMS&ALLOYS PART  ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_catalytic_empire = yes }
+		}
+		modifier = {
+			planet_metallurgists_food_upkeep_add = -3
+		}
+	}
+
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_catalytic_empire = no }
+		}
+		modifier = {
+			planet_metallurgists_minerals_upkeep_add = -2
+		}	
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = {
+				country_uses_consumer_goods = yes
+			}
+		}
+		planet_artisans_minerals_upkeep_add = -2
+	}
+
+################  RESEARCHER PART  ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_machine_empire = yes }
+		}
+		modifier = {
+			planet_researchers_energy_upkeep_add = -2
+		}
+	}
+
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_machine_empire = no }
+		}
+		modifier = {
+			planet_researchers_consumer_goods_upkeep_add = -1
+		}
+	}
+
+	triggered_planet_modifier = {
+		empire_size_districts_mult = -0.25
+	}
+	leader_class = { commander scientist official }
+	initial = no
+	randomized = no
+}
+
+################  BETA CORE  ################
+
+
+leader_trait_aicore_beta = {
+	immortal_leaders = yes
+	leader_trait_type = veteran
+	cost = 0
+	force_councilor_trait = no
+	inline_script = {
+		script = trait/icon
+		CLASS = leader
+		ICON = "GFX_leader_trait_aicore_beta"
+		RARITY = veteran
+		COUNCIL = no
+		TIER = none
+	}
+
+################ BASE RESOURCES PART ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { 
+				is_machine_empire = no
+				is_lithoid_empire = no
+				is_synthetic_empire = no
+			}
+		}
+		planet_technician_energy_produces_add = 1
+		planet_miners_minerals_produces_add = 1
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { 
+				is_machine_empire = no
+				is_lithoid_empire = yes
+			}
+		}
+		planet_technician_energy_produces_add = 1
+		planet_miners_minerals_produces_add = 2
+	}
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				owner = { is_machine_empire = yes }
+				owner = { is_synthetic_empire = yes }
+			}
+		}
+		modifier = {
+			planet_technician_energy_produces_add = 2
+			planet_miners_minerals_produces_add = 2
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				owner = { is_catalytic_empire = yes }
+				AND = {
+					owner = { is_machine_empire = no }
+					owner = { is_lithoid_empire = no }
+				}
+			}
+		}
+		modifier = {
+			planet_farmers_food_produces_add = 1
+		}
+	}
+
+
+	
+
+################  TMS&ALLOYS PART  ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_catalytic_empire = yes }
+		}
+		modifier = {
+				planet_metallurgists_food_upkeep_add = -3
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_catalytic_empire = no }
+		}
+		modifier = {
+				planet_metallurgists_minerals_upkeep_add = -2
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = {
+				country_uses_consumer_goods = yes
+			}
+		}
+		planet_artisans_minerals_upkeep_add = -2
+	}
+
+
+
+################  RESEARCHER PART  ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_machine_empire = yes }
+		}
+		modifier = {
+			planet_researchers_energy_upkeep_add = -2
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_machine_empire = no }
+		}
+		modifier = {
+			planet_researchers_consumer_goods_upkeep_add = -1
+		}
+	}
+
+################  MISC PART  ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_regular_empire = yes }
+			owner = { is_megacorp = no }
+		}
+		modifier = {
+			trade_value_mult = 0.05
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_regular_empire = yes }
+			owner = { is_megacorp = yes }
+		}
+		modifier = {
+			trade_value_mult = 0.10
+		}
+	}
+
+	triggered_self_modifier = {
+		leader_trait_selection_options_add = 4
+	}
+	triggered_planet_modifier = {
+		empire_size_districts_mult = -0.50
+		planet_buildings_upkeep_mult = -0,25
+		planet_districts_upkeep_mult = -0,25
+	}
+	leader_class = { commander scientist official }
+	initial = no
+	randomized = no
+}
+
+################  ALPHA CORE  ################
+
+leader_trait_aicore_alpha = {
+	immortal_leaders = yes
+	leader_trait_type = destiny
+	cost = 0
+	force_councilor_trait = no
+	inline_script = {
+		script = trait/icon
+		CLASS = leader
+		ICON = "GFX_leader_trait_aicore_alpha"
+		RARITY = paragon
+		COUNCIL = no
+		TIER = none
+	}
+
+################ BASE RESOURCES PART ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { 
+				is_machine_empire = no
+				is_lithoid_empire = no
+				is_synthetic_empire = no
+				}
+		}
+		planet_technician_energy_produces_add = 2
+		planet_miners_minerals_produces_add = 2
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { 
+				is_machine_empire = no
+				is_lithoid_empire = yes
+				}
+		}
+		planet_technician_energy_produces_add = 2
+		planet_miners_minerals_produces_add = 3
+	}
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				owner = { is_machine_empire = yes }
+				owner = { is_synthetic_empire = yes }
+			}
+		}
+		modifier = {
+			planet_technician_energy_produces_add = 3
+			planet_miners_minerals_produces_add = 3
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				owner = { is_catalytic_empire = yes }
+				AND = {
+					owner = { is_machine_empire = no }
+					owner = { is_lithoid_empire = no }
+				}
+			}
+		}
+		modifier = {
+			planet_farmers_food_produces_add = 2
+		}
+	}
+
+
+
+	
+
+################  TMS&ALLOYS PART  ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { 
+				is_catalytic_empire = yes
+				is_infernal_empire = no 
+				is_machine_empire = no 
+			}
+		}
+		modifier = {
+				planet_metallurgists_alloys_produces_add = 1.25
+				planet_metallurgists_food_upkeep_add = -3
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { 
+				is_catalytic_empire = no
+				is_infernal_empire = no 
+				is_machine_empire = no 
+			}
+		}
+		modifier = {
+				planet_metallurgists_alloys_produces_add = 1
+				planet_metallurgists_minerals_upkeep_add = -2
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { 
+				is_catalytic_empire = no
+				OR = {
+					is_infernal_empire = yes 
+					is_machine_empire = yes 
+				}
+			}
+		}
+		modifier = {
+				planet_metallurgists_alloys_produces_add = 2
+				planet_metallurgists_minerals_upkeep_add = -2
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { 
+				is_catalytic_empire = yes
+				OR = {
+					is_infernal_empire = yes 
+					is_machine_empire = yes 
+				}
+			}
+		}
+		modifier = {
+				planet_metallurgists_alloys_produces_add = 2.5
+				planet_metallurgists_food_upkeep_add = -3
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = {
+				country_uses_consumer_goods = yes
+			}
+		}
+		planet_artisans_minerals_upkeep_add = -2
+		planet_artisans_consumer_goods_produces_add = 2
+	}
+
+
+
+################  RESEARCHER PART  ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_machine_empire = yes }
+		}
+		modifier = {
+			planet_researchers_energy_upkeep_add = -2
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_machine_empire = no }
+		}
+		modifier = {
+			planet_researchers_consumer_goods_upkeep_add = -1
+		}
+	}
+	triggered_planet_modifier = {
+		planet_researchers_physics_research_produces_add = 1
+		planet_researchers_engineering_research_produces_add = 1
+		planet_researchers_society_research_produces_add = 1
+		custom_tooltip = AICORE_RESEARCH_TOOLTIP
+	}
+
+################  MISC PART  ################
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_regular_empire = yes }
+			owner = { is_megacorp = no }
+		}
+		modifier = {
+			trade_value_mult = 0.10
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner = { is_regular_empire = yes }
+			owner = { is_megacorp = yes }
+		}
+		modifier = {
+			trade_value_mult = 0.20
+		}
+	}
+	triggered_self_modifier = {
+		leader_trait_selection_options_add = 5
+	}
+	triggered_planet_modifier = {
+		planet_stability_add = 30
+		empire_size_pops_mult = -0.25
+	}
+	sector_modifier = {
+		planet_stability_add = 15
+		empire_size_districts_mult = -0.10
+		empire_size_pops_mult = -0.10
+	}
+
+####end
+	leader_class = { commander scientist official }
+	initial = no
+	randomized = no
+}

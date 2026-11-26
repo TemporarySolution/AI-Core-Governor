@@ -1,0 +1,11 @@
+﻿l_german:
+	aicore.1.name: "What a tast name"
+    	aicore.1.desc:0 "A new AI governor has been appointed to oversee the planet. Recruit or dismiss them from their duties."
+    	aicore.2.desc:0 "A new AI governor has been appointed to oversee the planet. Recruit or dismiss them from their duties."
+    	aicore.3.desc:0 "A new AI governor has been appointed to oversee the planet. Recruit or dismiss them from their duties."
+      	aicore_planetary_dismiss:0 "Dismiss the AI governor from their duties. Building will be destroyed!"
+     	AICORE_NODE:0 "Hire AI Governor"
+      	aicore_finish_fragmenting_node:0 "Hire the AI governor to oversee the planet."
+        AICORE_NODE_TYPE_CHANGE_COMMANDER:0 "$commander_subclass$  $subclass_commander_governor$"
+        AICORE_NODE_TYPE_CHANGE_OFFICIAL:0 "$official_subclass$  $subclass_official_governor$"
+        AICORE_NODE_TYPE_CHANGE_SCIENTIST:0 "$scientist_subclass$  $subclass_scientist_governor$"

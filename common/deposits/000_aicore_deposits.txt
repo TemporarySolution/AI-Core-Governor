@@ -1,0 +1,42 @@
+## Possible Deposit Variables ##
+# resources, resource and amount
+# potential trigger (planet scope)
+# blocked_modifier - applied to planet only when deposit blocker has been cleared
+# constant_modifier - applied to planet always
+# blocker = <key/any/none> - default any
+# station = station class in orbit to gather
+
+#Synthetic Fertitily Deposits
+d_aicore_chamber = {
+	icon = d_aicore_chamber
+	is_for_colonizable = yes
+
+	category = deposit_cat_rare
+
+	potential = { always = no }
+
+	resources = {
+		produces = {
+			trigger = {
+				leader = { has_trait = leader_trait_aicore_alpha }
+			}
+			energy = -60
+		}
+		produces = {
+			trigger = {
+				leader = { has_trait = leader_trait_aicore_beta }
+			}
+			energy = -30
+		}
+		produces = {
+			trigger = {
+				leader = { has_trait = leader_trait_aicore_gamma }
+			}
+			energy = -15
+		}
+	}
+	drop_weight = {
+        weight = 0
+    	}
+
+}

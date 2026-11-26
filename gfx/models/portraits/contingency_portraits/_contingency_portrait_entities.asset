@@ -1,0 +1,190 @@
+
+entity = {
+	name = "contingency_robot_1_entity"
+	pdxmesh = "contingency_robot_1_mesh"
+	
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle" animation_blend_time = 0.25 animation_speed = 1.0 chance = 3.0 looping = no next_state = idle
+		start_event = { trigger_once = yes sound = { soundeffect = "incoming_ai_message_state_01" } }
+	
+		event = { time = 0 node = "small_lamp1_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "small_lamp2_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "medium_lamp_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "large_lamp_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+	}
+	state = { name = "idle"	animation = "idle2" animation_blend_time = 0.25 animation_speed = 1.0 chance = 1.0 looping = no next_state = idle
+		event = { trigger_once = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+	}
+	scale = 1.0
+	
+	attach = { root = "AI_background_details_entity" }
+}
+entity = {
+	name = "contingency_robot_2_entity"
+	pdxmesh = "contingency_robot_2_mesh"
+	
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle" animation_blend_time = 0.25 animation_speed = 1.0 chance = 3.0 looping = no next_state = idle
+		start_event = { trigger_once = yes sound = { soundeffect = "incoming_ai_message_state_01" } }
+	
+		event = { time = 0 node = "small_lamp1_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "small_lamp2_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "medium_lamp_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "large_lamp_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+	}
+	state = { name = "idle"	animation = "idle2" animation_blend_time = 0.25 animation_speed = 1.0 chance = 1.0 looping = no next_state = idle
+		event = { trigger_once = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+	}
+	scale = 1.0
+	
+	attach = { root = "AI_background_details_entity" }
+}
+entity = {
+	name = "contingency_robot_3_entity"
+	pdxmesh = "contingency_robot_3_mesh"
+	
+	default_state = "idle"
+	state = { name = "idle"	animation = "idle" animation_blend_time = 0.25 animation_speed = 1.0 chance = 3.0 looping = no next_state = idle
+		start_event = { trigger_once = yes sound = { soundeffect = "incoming_ai_message_state_01" } }
+	
+		event = { time = 0 node = "small_lamp1_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "small_lamp2_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "medium_lamp_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+		event = { time = 0 node = "large_lamp_locator" particle = "ai_portrait_blink_particle" trigger_once = yes keep_particle = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+	}
+	state = { name = "idle"	animation = "idle2" animation_blend_time = 0.25 animation_speed = 1.0 chance = 1.0 looping = no next_state = idle
+		event = { trigger_once = yes sound = { soundeffect = "incoming_ai_message_beepx" } }
+	}
+	scale = 1.0
+	
+	attach = { root = "AI_background_details_entity" }
+}
+######
+# Contingency Room
+######
+
+# Red
+entity = {
+	name = "contingency_portrait_1_entity"
+	pdxmesh = "contingency_room_1_background_mesh"
+	
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" 
+		start_event = { node = "energy_effect" particle = "ai_crisis_room_energy_effect" keep_particle = yes trigger_once = yes }
+		start_event = { node = "scene_main" particle = "ai_crisis_room_smoke_effectk" keep_particle = yes trigger_once = yes }
+		start_event = { trigger_once = yes sound = { soundeffect = "incoming_ai_message_state_01" } } 
+	}
+	
+	attach = { name = "details" root = "contingency_room_1_details_entity" }
+	attach = { scene_main = "contingency_room_1_foreground_entity" }
+	
+	game_data = {
+		uv_animation_speed 		= 0.3
+		uv_animation_direction 	= { 0.5 1.0 }
+	}
+	
+	scale = 1.3
+}
+entity = {
+	name = "contingency_room_1_details_entity"
+	pdxmesh = "contingency_room_1_mesh"
+	
+	get_state_from_parent = no
+	
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" }
+	
+	game_data = {
+		uv_animation_speed 		= 0.02
+		uv_animation_direction 	= { 0.0 1.0 }
+	}
+}
+
+entity = {
+	name = "contingency_room_1_foreground_entity"
+	pdxmesh = "contingency_room_1_foreground_mesh"
+}
+# Blue
+entity = {
+	name = "contingency_portrait_2_entity"
+	pdxmesh = "contingency_room_2_background_mesh"
+	
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" 
+		start_event = { node = "energy_effect" particle = "ai_crisis_room_2_energy_effect" keep_particle = yes trigger_once = yes }
+		start_event = { node = "scene_main" particle = "ai_crisis_room_2_smoke_effect" keep_particle = yes trigger_once = yes }
+		start_event = { trigger_once = yes sound = { soundeffect = "ai_crisis_room_amb" } }
+		start_event = { trigger_once = yes sound = { soundeffect = "ai_crisis_room_hits" } }
+		start_event = { trigger_once = yes sound = { soundeffect = "ai_crisis_room_energy" } }
+	}
+	
+	attach = { name = "details" root = "contingency_room_2_details_entity" }
+	attach = { scene_main = "contingency_room_2_foreground_entity" }
+	
+	game_data = {
+		uv_animation_speed 		= 0.3
+		uv_animation_direction 	= { 0.5 1.0 }
+	}
+	
+	scale = 1.3
+}
+entity = {
+	name = "contingency_room_2_details_entity"
+	pdxmesh = "contingency_room_2_mesh"
+	
+	get_state_from_parent = no
+	
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" }
+	
+	game_data = {
+		uv_animation_speed 		= 0.02
+		uv_animation_direction 	= { 0.0 1.0 }
+	}
+}
+
+entity = {
+	name = "contingency_room_2_foreground_entity"
+	pdxmesh = "contingency_room_2_foreground_mesh"
+}
+# Green
+entity = {
+	name = "contingency_portrait_3_entity"
+	pdxmesh = "contingency_room_3_background_mesh"
+	
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" 
+		start_event = { node = "energy_effect" particle = "ai_crisis_room_2_energy_effect" keep_particle = yes trigger_once = yes }
+		start_event = { node = "scene_main" particle = "ai_crisis_room_2_smoke_effectx" keep_particle = yes trigger_once = yes }
+		start_event = { trigger_once = yes sound = { soundeffect = "ai_crisis_room_amb" } }
+	}
+	
+	attach = { name = "details" root = "contingency_room_3_details_entity" }
+	attach = { scene_main = "contingency_room_3_foreground_entity" }
+	
+	game_data = {
+		uv_animation_speed 		= 0.3
+		uv_animation_direction 	= { 0.5 1.0 }
+	}
+	
+	scale = 1.3
+}
+entity = {
+	name = "contingency_room_3_details_entity"
+	pdxmesh = "contingency_room_3_mesh"
+	
+	get_state_from_parent = no
+	
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" }
+	
+	game_data = {
+		uv_animation_speed 		= 0.02
+		uv_animation_direction 	= { 0.0 1.0 }
+	}
+}
+
+entity = {
+	name = "contingency_room_3_foreground_entity"
+	pdxmesh = "contingency_room_3_foreground_mesh"
+}

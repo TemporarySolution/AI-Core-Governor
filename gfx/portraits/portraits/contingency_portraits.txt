@@ -1,0 +1,121 @@
+
+
+portrait_groups = {
+################## Red ###########################		
+	contingency_portrait_red  = {
+		default = contingency_big_1
+		game_setup = { 
+			add = {
+				portraits = {
+					contingency_big_1
+				}
+			}
+		}
+
+		#leader scope 
+		ruler = {
+				add = {
+				portraits = {
+					contingency_big_1
+				}
+			}
+		
+		}
+		
+		#species scope
+		species = { #generic portrait for a species
+			set = {
+				portraits = {
+					 contingency_robot_1
+				}
+			}
+		}		
+		
+		#pop scope
+		pop = { #for a specific pop
+			add = {
+				portraits = {
+					contingency_robot_1
+				}
+			}
+		}
+	}
+################## Blue ###########################	
+	contingency_portrait_blue  = {
+		default = contingency_big_2
+		game_setup = { 
+			add = {
+				portraits = {
+					contingency_big_2
+				}
+			}
+		}
+
+		#leader scope 
+		ruler = {
+				add = {
+				portraits = {
+					contingency_big_2
+				}
+			}
+		
+		}
+		
+		#species scope
+		species = { #generic portrait for a species
+			set = {
+				portraits = {
+					 contingency_robot_2
+				}
+			}
+		}		
+		
+		#pop scope
+		pop = { #for a specific pop
+			add = {
+				portraits = {
+					contingency_robot_2
+				}
+			}
+		}
+	}
+################## Green ###########################
+	contingency_portrait_green  = {
+		default = contingency_big_3
+		game_setup = { 
+			add = {
+				portraits = {
+					contingency_big_3
+				}
+			}
+		}
+
+		#leader scope 
+		ruler = {
+				add = {
+				portraits = {
+					contingency_big_3
+				}
+			}
+		
+		}
+		
+		#species scope
+		species = { #generic portrait for a species
+			set = {
+				portraits = {
+					 contingency_robot_3
+				}
+			}
+		}		
+		
+		#pop scope
+		pop = { #for a specific pop
+			add = {
+				portraits = {
+					contingency_robot_3
+				}
+			}
+		}
+	}
+}

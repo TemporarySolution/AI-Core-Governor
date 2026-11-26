@@ -1,0 +1,199 @@
+# common\scripted_effects\aicore_scripted_effects.txt
+
+#test_effecto = {
+#	export_trigger_value_to_variable = {
+#		trigger = num_assigned_jobs
+#		parameters = {
+#			job = miner
+#		}
+#		variable = miner_mult
+#	}
+#}
+
+country_create_aicore_planetary_governing_node_gamma = {
+	country_create_aicore_planetary_governing_node = { SKILL = 3 CLASS = commander CORE = gamma}
+}
+
+country_create_aicore_planetary_governing_node_beta = {
+	country_create_aicore_planetary_governing_node = { SKILL = 5 CLASS = official CORE = beta }
+}
+
+country_create_aicore_planetary_governing_node_alpha = {
+	country_create_aicore_planetary_governing_node = { SKILL = 10 CLASS = scientist CORE = alpha }
+}
+
+country_create_aicore_planetary_governing_node = {
+	ruler = {
+		save_event_target_as = aicore_ruler
+	}
+	create_leader = {
+		class = $CLASS$
+		species = root.owner.built_species
+		name = aicore_planetary_governing_node
+		skill = $SKILL$
+		gender = indeterminable
+		immortal = yes
+		event_leader = yes
+		skip_background_generation = yes
+		can_manually_change_location = no
+		hide_leader = yes
+		can_assign_to_council = no
+		custom_description = aicore_planetary_governing_node_desc
+		randomize_traits = no
+		background_ethic = $ETHIC|ethic_gestalt_consciousness$
+		effect = {
+			if = {	# Avoids sudden synth trait to appear
+				limit = {
+					has_trait = leader_trait_synthetic
+				}
+				remove_trait = leader_trait_synthetic
+			}
+			save_event_target_as = aicore_planetary_governing_node
+		}
+		####### AMBIENT SOUND #######
+		start_event = { 
+			trigger_once = yes 
+			sound = { soundeffect = "sfx_amb_crisis_contingency" } 
+		}
+		########
+	}
+	event_target:aicore_planetary_governing_node = {
+		generate_core = { CLASS = leader_class CORE = $CORE$ }
+	}
+	
+	event_target:aicore_planetary_governing_node = {
+		set_name = {
+			key = "aicore_planetary_governing_node"
+			variable_string = "\\[aicore_planetary_governing_node_planet\\]"
+		}
+		set_owner = event_target:aicore_planetary_governing_node_planet.owner
+		event_target:aicore_planetary_governing_node_planet = {
+			assign_leader = event_target:aicore_planetary_governing_node
+		}
+		set_leader_flag = leader_death_events_blocked
+		if = {
+			limit = {
+				has_trait = leader_trait_aicore_alpha
+			}
+			set_leader_flag = immune_to_negative_traits
+		}
+	}
+	
+}
+
+generate_core = {
+	change_leader_class = $CLASS$
+	remove_all_traits = yes
+	add_trait = {
+		trait = subclass_$CLASS$_governor
+		show_message = no
+	}
+	add_trait = {
+		trait = leader_trait_aicore_$CORE$
+		show_message = no
+	}
+	switch = {
+		trigger = has_trait
+		leader_trait_aicore_gamma = {
+			change_leader_portrait=contingency_robot_1
+			switch = {
+				trigger = leader_class
+				commander = {
+					add_trait = {
+						trait = leader_trait_righteous
+						show_message = no
+					}
+				}
+				official = {
+					add_trait = {
+						trait = leader_trait_righteous
+						show_message = no
+					}
+				}
+				scientist = {
+					add_trait = {
+						trait = leader_trait_collaborator
+						show_message = no
+					}
+				}
+			}
+		}
+		leader_trait_aicore_beta = {
+			change_leader_portrait=contingency_robot_3
+			switch = {
+				trigger = leader_class
+				commander = {
+					add_trait = {
+						trait = leader_trait_righteous
+						show_message = no
+					}
+					add_trait = {
+						trait = leader_trait_iron_fist
+						show_message = no
+					}
+				}
+				official = {
+					add_trait = {
+						trait = leader_trait_righteous
+						show_message = no
+					}
+					add_trait = {
+						trait = leader_trait_trade_focus
+						show_message = no
+					}
+				}
+				scientist = {
+					add_trait = {
+						trait = leader_trait_collaborator_2
+						show_message = no
+					}
+				}
+			}
+		}
+		leader_trait_aicore_alpha = {
+			change_leader_portrait=contingency_robot_2
+			switch = {
+				trigger = leader_class
+				commander = {
+					add_trait = {
+						trait = leader_trait_righteous_2
+						show_message = no
+					}
+					add_trait = {
+						trait = leader_trait_iron_fist_2
+						show_message = no
+					}
+					add_trait = {
+						trait = leader_trait_enlister
+						show_message = no
+					}
+				}
+				official = {
+					add_trait = {
+						trait = leader_trait_righteous_2
+						show_message = no
+					}
+					add_trait = {
+						trait = leader_trait_trade_focus_2
+						show_message = no
+					}
+					add_trait = {
+						trait = leader_trait_architectural_interest
+						show_message = no
+					}
+				}
+				scientist = {
+					add_trait = {
+						trait = leader_trait_collaborator_3
+						show_message = no
+					}
+					add_trait = {
+						trait = leader_trait_environmental_engineer
+						show_message = no
+					}
+				}
+			}
+		}
+	}
+}
+

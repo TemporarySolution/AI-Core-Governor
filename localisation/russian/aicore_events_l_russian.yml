@@ -1,0 +1,12 @@
+﻿l_russian:
+	aicore.1.name: "What a tast name"
+    	aicore.1.desc:0 "Новое Ядро ИИ было назначено управлять планетой. Наймиет или отстрание ИИ от своих обязанастей."
+    	aicore.2.desc:0 "Новое Ядро ИИ было назначено управлять планетой. Наймиет или отстрание ИИ от своих обязанастей."
+    	aicore.3.desc:0 "Новое Ядро ИИ было назначено управлять планетой. Наймиет или отстрание ИИ от своих обязанастей."
+      	aicore_planetary_dismiss:0 "Отстрание ИИ от своих обязанастей. Здание будет разрушено!"
+     	AICORE_NODE:0 "Нанять Ядро ИИ"
+      	aicore_finish_fragmenting_node:0 "Нанять Ядро ИИ управлять планетой"
+	AICORE_NODE_TYPE_CHANGE_COMMANDER:0 "$commander_subclass$  $subclass_commander_governor$"
+	AICORE_NODE_TYPE_CHANGE_OFFICIAL:0 "$official_subclass$  $subclass_official_governor$"
+	AICORE_NODE_TYPE_CHANGE_SCIENTIST:0 "$scientist_subclass$  $subclass_scientist_governor$"
+

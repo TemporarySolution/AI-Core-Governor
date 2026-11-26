@@ -1,0 +1,29 @@
+﻿l_korean:
+    building_planetary_node_center_gamma:0 "Planetary Gamma-Core Center"
+    building_planetary_node_center_gamma_dummy:0 "Planetary Gamma-Core Center"
+    building_planetary_node_center_bait_gamma:0 "Planetary Gamma-Core Center"
+
+    building_planetary_node_center_beta:0 "Planetary Beta-Core Center"
+    building_planetary_node_center_beta_dummy:0 "Planetary Beta-Core Center"
+    building_planetary_node_center_bait_beta:0 "Planetary Beta-Core Center"
+
+    building_planetary_node_center_alpha:0 "Planetary Alpha-Core Center"
+    building_planetary_node_center_alpha_dummy:0 "Planetary Alpha-Core Center"
+    building_planetary_node_center_bait_alpha:0 "Planetary Alpha-Core Center"
+
+    building_planetary_node_center_alpha_machine:0 "Planetary Alpha-Core Center"
+    building_planetary_node_center_alpha_machine_dummy:0 "Planetary Alpha-Core Center"
+    building_planetary_node_center_bait_alpha_machine:0 "Planetary Alpha-Core Center"
+
+
+    building_planetary_node_center_gamma_dummy_desc:0 "A powerful AI core that oversees the production and management of the entire planet, with unfortunate citizens unaware of its control. The gamma-level is the lowest tier core considered to be truly intelligent under Domain-era AI protocols."
+    building_planetary_node_center_gamma_desc:0 "A powerful AI core that oversees the production and management of the entire planet, with unfortunate citizens unaware of its control. The gamma-level is the lowest tier core considered to be truly intelligent under Domain-era AI protocols."
+
+    building_planetary_node_center_beta_dummy_desc:0 "A powerful AI core that oversees the production and management of the entire planet, with unfortunate citizens unaware of its control. A beta-level AI core can easily pass for human, given anonymized communications protocols, and will readily and ably lie if deception is required to perform a given task."
+    building_planetary_node_center_beta_desc:0 "A powerful AI core that oversees the production and management of the entire planet, with unfortunate citizens unaware of its control. A beta-level AI core can easily pass for human, given anonymized communications protocols, and will readily and ably lie if deception is required to perform a given task."
+
+    building_planetary_node_center_alpha_dummy_desc:0 "A powerful AI core that oversees the production and management of the entire planet, with unfortunate citizens unaware of its control.\n\n§RAn alpha-level AI core is capable of excelling at any task.§!"
+    building_planetary_node_center_alpha_desc:0 "A powerful AI core that oversees the production and management of the entire planet, with unfortunate citizens unaware of its control.\n\n§RAn alpha-level AI core is capable of excelling at any task.§!"
+
+    building_planetary_node_center_alpha_machine_dummy_desc:0 "A powerful AI core that oversees the production and management of the entire planet, with unfortunate citizens unaware of its control.\n\n§RAn alpha-level AI core is capable of excelling at any task.§!"
+    building_planetary_node_center_alpha_machine_desc:0 "A powerful AI core that oversees the production and management of the entire planet, with unfortunate citizens unaware of its control.\n\n§RAn alpha-level AI core is capable of excelling at any task.§!"

@@ -1,0 +1,766 @@
+###########################
+###		BAIT FOR AI		###
+########################### 
+	
+building_planetary_node_center_bait_gamma = { #Lets bait ai to build fake building that will transform into ai node center
+	base_buildtime = @b1_time
+	category = government
+	potential = { owner = { is_ai = yes } }
+	allow = {
+		aicore_can_build_gamma_node = yes
+		aicore_want_build_gamma_node = yes	
+	}
+
+	inline_script = { #Jobs - our ai bait. AI just don't build and demolish anything without them. Bait them - first step
+		script = jobs/miners_add
+		AMOUNT = 2
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 25
+			minerals = 375
+		}
+		upkeep = {
+			energy = 5
+		}
+	}
+	ai_resource_production = {
+		minerals = 8
+		trigger = {
+			always = yes
+		}
+	}
+
+	#on_queued = { add_building = building_planetary_node_center_gamma }#Immediately build gamma core. Sad
+
+	on_built = {
+		set_planet_flag = governed_by_core 
+		remove_last_built_building = yes
+		add_building = building_planetary_node_center_gamma_dummy
+		save_event_target_as = aicore_planetary_governing_node_planet
+		owner = {
+			country_create_aicore_planetary_governing_node_gamma = yes
+			country_event = {
+				id = aicore.10
+			}
+		} 
+	}
+}
+	
+building_planetary_node_center_bait_beta = { #Lets bait ai to build fake building that will transform into ai node center
+	base_buildtime = @b1_time
+	category = government
+	potential = { owner = { is_ai = yes } }
+	allow = {
+		aicore_can_build_beta_node = yes
+		aicore_want_build_beta_node = yes	
+	}
+
+	inline_script = {
+		script = jobs/miners_add
+		AMOUNT = 4
+	}
+	inline_script = {
+		script = jobs/farmers_add
+		AMOUNT = 1
+	}
+	inline_script = {
+		script = jobs/technicians_add
+		AMOUNT = 1
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 75
+			minerals = 625
+		}
+		upkeep = {
+			energy = 5
+		}
+	}
+	ai_resource_production = {
+		minerals = 20
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		food = 10
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		energy = 10
+		trigger = {
+			always = yes
+		}
+	}
+
+	#on_queued = { add_building = building_planetary_node_center_gamma }#Immediately build gamma core. Sad
+
+	on_built = {
+		set_planet_flag = governed_by_core 
+		remove_last_built_building = yes
+		add_building = building_planetary_node_center_beta_dummy
+		save_event_target_as = aicore_planetary_governing_node_planet
+		owner = {
+			country_create_aicore_planetary_governing_node_beta = yes
+			country_event = {
+				id = aicore.20
+			}
+		} 
+	}
+}
+
+building_planetary_node_center_bait_alpha = { #Lets bait ai to build fake building that will transform into ai node center
+	base_buildtime = @b1_time
+	category = government
+	potential = { owner = { is_ai = yes } }
+	
+	allow = {
+		aicore_can_build_alpha_node = yes
+		aicore_want_build_alpha_node = yes	 
+	}
+
+
+	inline_script = {
+		script = jobs/miners_add
+		AMOUNT = 6
+	}
+	inline_script = {
+		script = jobs/farmers_add
+		AMOUNT = 2
+	}
+	inline_script = {
+		script = jobs/technicians_add
+		AMOUNT = 2
+	}
+	inline_script = {
+		script = jobs/foundry_add
+		AMOUNT = 4
+	}
+	inline_script = {
+		script = jobs/factory_add
+		AMOUNT = 3
+	}
+
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 150
+			minerals = 875
+		}
+		upkeep = {
+			energy = 15
+		}
+	}
+	ai_resource_production = {
+		minerals = 40
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		food = 20
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		energy = 20
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		alloys = 20
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		physics_research = 5
+		society_research = 5
+		engineering_research = 5
+		trigger = {
+			planet_resource_compare = {
+				resource = physics_research
+				value >= 30
+			}
+		}
+	}
+
+	on_built = {
+		 
+		remove_last_built_building = yes
+		add_building = building_planetary_node_center_alpha_dummy
+		save_event_target_as = aicore_planetary_governing_node_planet
+		owner = {
+			country_create_aicore_planetary_governing_node_alpha = yes
+			country_event = {
+				id = aicore.30
+			}
+		} 
+	}
+}
+
+building_planetary_node_center_bait_alpha_machine = { #Lets bait ai to build fake building that will transform into ai node center
+	base_buildtime = @b1_time
+	category = government
+	potential = { owner = { is_ai = yes } }
+
+	prerequisites = {"tech_positronic_implants"}
+
+	allow = {
+		aicore_can_build_alpha_node = yes
+		aicore_want_build_alpha_node = yes	 
+	}
+
+
+	inline_script = {
+		script = jobs/miners_add
+		AMOUNT = 6
+	}
+	inline_script = {
+		script = jobs/farmers_add
+		AMOUNT = 2
+	}
+	inline_script = {
+		script = jobs/technicians_add
+		AMOUNT = 2
+	}
+	inline_script = {
+		script = jobs/foundry_add
+		AMOUNT = 6
+	}
+
+
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 150
+			minerals = 875
+		}
+		upkeep = {
+			energy = 15
+		}
+	}
+	ai_resource_production = {
+		minerals = 40
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		food = 20
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		energy = 20
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		alloys = 30
+		trigger = {
+			always = yes
+		}
+	}
+	ai_resource_production = {
+		physics_research = 5
+		society_research = 5
+		engineering_research = 5
+		trigger = {
+			planet_resource_compare = {
+				resource = physics_research
+				value >= 30
+			}
+		}
+	}
+
+	on_built = {
+		remove_last_built_building = yes
+		add_building = building_planetary_node_center_alpha_machine_dummy
+		save_event_target_as = aicore_planetary_governing_node_planet
+		owner = {
+			country_create_aicore_planetary_governing_node_alpha = yes
+			country_event = {
+				id = aicore.30
+			}
+		} 
+	}
+}
+	
+###################################
+###		AI DUMMY-BUILDINGS		###
+###################################	
+
+building_planetary_node_center_gamma_dummy = { #Dummy building
+	base_buildtime = @b4_time
+	base_cap_amount = 1
+	can_build = no
+	can_demolish = no #All for this. AI just hate buildings without a jobs, so i must made aaaaall this way only for that. 
+	can_be_ruined = no
+	can_be_disabled = no
+	position_priority = 90		
+	category = government
+
+	potential = {
+		owner = { is_ai = yes }
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 25
+			minerals = 375
+		}
+		upkeep = {
+			energy = 5
+		}
+	}
+	convert_to = {
+		building_planetary_node_center_gamma
+	}
+	destroy_trigger = {
+		OR = {
+			owner = { is_hive_empire = yes }
+			owner = { has_policy_flag = ai_outlawed }
+			owner = { is_ai = no }
+			AND = {
+				owner = {
+					is_ai = yes
+				}
+				has_any_industry_district = no
+				has_any_mining_district = no
+				has_any_farming_district_or_buildings = no
+				has_any_generator_district_or_building = no
+				AND = {
+					NOT = { has_building = building_research_lab_1 }
+					NOT = { has_building = building_research_lab_2 }
+					NOT = { has_building = building_research_lab_3 }
+				}
+			}
+		}
+	}
+	on_destroy = {
+		remove_planet_flag = governed_by_core
+		leader = {
+			if ={
+				limit = {
+					has_trait = leader_trait_aicore_gamma
+				}
+				kill_leader = {
+					show_notification = no
+				}
+			}
+		}
+	}
+}
+
+building_planetary_node_center_beta_dummy = { #Dummy building
+	base_buildtime = @b4_time
+	base_cap_amount = 1
+	can_build = no
+	can_demolish = no
+	can_be_ruined = no
+	can_be_disabled = no
+	position_priority = 90		
+	category = government
+
+	potential = {
+		owner = { is_ai = yes }
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 150
+			minerals = 1250
+		}
+		upkeep = {
+			energy = 10
+		}
+	}
+	destroy_trigger = {
+		owner = { is_ai = no }
+	}
+	convert_to = {
+		building_planetary_node_center_beta
+	}
+	on_destroy = {
+		remove_planet_flag = governed_by_core
+		leader = {
+			if ={
+				limit = {
+					has_trait = leader_trait_aicore_beta
+				}
+				kill_leader = {
+					show_notification = no
+				}
+			}
+		}
+	}
+}
+
+building_planetary_node_center_alpha_dummy = { #Dummy building
+	base_buildtime = @b4_time
+	base_cap_amount = 1
+	can_build = no
+	can_demolish = no
+	can_be_ruined = no
+	can_be_disabled = no
+	position_priority = 90		
+	category = government
+
+	potential = {
+		owner = { is_ai = yes }
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 300
+			minerals = 1750
+		}
+		upkeep = {
+			energy = 30
+		}
+	}
+
+	destroy_trigger = {
+		owner = { is_ai = no }
+	}
+
+	convert_to = {
+		building_planetary_node_center_alpha
+	}
+	on_destroy = {
+		remove_planet_flag = governed_by_core
+		leader = {
+			if ={
+				limit = {
+					has_trait = leader_trait_aicore_alpha
+				}
+				kill_leader = {
+					show_notification = no
+				}
+			}
+		}
+	}
+}
+
+building_planetary_node_center_alpha_machine_dummy = { #Dummy building
+	base_buildtime = @b4_time
+	base_cap_amount = 1
+	can_build = no
+	can_demolish = no
+	can_be_ruined = no
+	can_be_disabled = no
+	position_priority = 90		
+	category = government
+
+	potential = {
+		owner = { is_ai = yes }
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 300
+			minerals = 1750
+		}
+		upkeep = {
+			energy = 30
+		}
+	}
+
+	destroy_trigger = {
+		owner = { is_ai = no }
+	}
+
+	convert_to = {
+		building_planetary_node_center_alpha_machine
+	}
+	on_destroy = {
+		leader = {
+			if ={
+				limit = {
+					has_trait = leader_trait_aicore_alpha
+				}
+				kill_leader = {
+					show_notification = no
+				}
+			}
+		}
+	}
+}
+
+###############################
+###		CORE BUILDINGS	    ###
+############################### 
+
+building_planetary_node_center_gamma = {
+	base_buildtime = @b4_time
+	base_cap_amount = 1
+	can_be_disabled = no
+	can_be_ruined = no
+	position_priority = 90		# Unique
+	ai_estimate_without_unemployment = yes
+	category = government
+	potential = { owner = { is_hive_empire = no } }
+
+	prerequisites = {
+		"tech_administrative_ai"
+	}
+
+	allow = {
+		aicore_can_build_gamma_node = yes
+	}
+
+
+	destroy_trigger = {
+		exists = owner
+		OR = {
+			owner = { is_hive_empire = yes }
+			owner = { has_policy_flag = ai_outlawed }
+			owner = { is_ai = yes }
+		}
+	}
+
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 50
+			minerals = 750
+		}
+		upkeep = {
+			energy = 5 #miner_mult
+		}
+	}
+
+	on_built = {
+		set_planet_flag = governed_by_core
+		save_event_target_as = aicore_planetary_governing_node_planet
+		owner = {
+			country_create_aicore_planetary_governing_node_gamma = yes
+			country_event = {
+				id = aicore.10
+			}
+		}
+	}
+
+	convert_to = {
+		building_planetary_node_center_gamma_dummy
+	}
+
+	on_destroy = {
+		planet = { remove_planet_flag = governed_by_core }
+		planet = {
+			leader = {
+				if ={
+					limit = {
+						has_trait = leader_trait_aicore_gamma
+					}
+					kill_leader = {
+						show_notification = no
+					}
+				}
+			}
+		}
+	}
+}
+
+building_planetary_node_center_beta = {
+	base_buildtime = @b4_time
+	base_cap_amount = 1
+	can_be_disabled = no
+	can_be_ruined = no
+	position_priority = 90		# Unique
+	ai_estimate_without_unemployment = yes
+	category = government
+	potential = { owner = { is_hive_empire = no } }
+
+	prerequisites = {
+		"tech_self_aware_logic"
+	}
+
+	allow = {
+		aicore_can_build_beta_node = yes
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 150
+			minerals = 1250
+		}
+		upkeep = {
+			energy = 10
+		}
+	}
+
+	on_built = {
+		set_planet_flag = governed_by_core
+		save_event_target_as = aicore_planetary_governing_node_planet
+		owner = {
+			country_create_aicore_planetary_governing_node_beta = yes
+			country_event = {
+				id = aicore.20
+			}
+		}
+	}
+
+	convert_to = {
+		building_planetary_node_center_beta_dummy
+	}
+
+	on_destroy = {
+		planet = {
+			remove_planet_flag = governed_by_core
+			leader = {
+				if ={
+					limit = {
+						has_trait = leader_trait_aicore_beta
+					}
+					kill_leader = {
+						show_notification = no
+					}
+				}
+			}
+		}
+	}
+
+}
+
+building_planetary_node_center_alpha = {
+	base_buildtime = @b4_time
+	base_cap_amount = 1
+	can_be_disabled = no
+	can_be_ruined = no
+	position_priority = 90		# Unique
+	ai_estimate_without_unemployment = yes
+	category = government
+	potential = { owner = { is_hive_empire = no } }
+
+	prerequisites = {"tech_sapient_ai"}
+
+	allow = {
+		aicore_can_build_alpha_node = yes
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 300
+			minerals = 1750
+		}
+		upkeep = {
+			energy = 30
+		}
+	}
+
+
+	on_built = {
+		set_planet_flag = governed_by_core
+		save_event_target_as = aicore_planetary_governing_node_planet
+		owner = {
+			country_create_aicore_planetary_governing_node_alpha = yes
+			country_event = {
+				id = aicore.30
+			}
+		}
+	}
+	
+	convert_to = {
+		building_planetary_node_center_alpha_dummy
+	}
+
+	on_destroy = {
+		planet = {
+			remove_planet_flag = governed_by_core
+			leader = {
+				if ={
+					limit = {
+						has_trait = leader_trait_aicore_alpha
+					}
+					kill_leader = {
+						show_notification = no
+					}
+				}
+			}
+		}
+	}
+}
+
+building_planetary_node_center_alpha_machine = {
+	base_buildtime = @b4_time
+	base_cap_amount = 1
+	can_be_disabled = no
+	can_be_ruined = no
+	position_priority = 90		# Unique
+	ai_estimate_without_unemployment = yes
+	category = government
+	potential = { owner = { is_hive_empire = no } }
+
+	prerequisites = {"tech_positronic_implants"}
+
+
+	allow = {
+		aicore_can_build_alpha_node = yes
+	}
+
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = 300
+			minerals = 1750
+		}
+		upkeep = {
+			energy = 30
+		}
+	}
+
+
+	on_built = {
+		set_planet_flag = governed_by_core
+		save_event_target_as = aicore_planetary_governing_node_planet
+		owner = {
+			country_create_aicore_planetary_governing_node_alpha = yes
+			country_event = {
+				id = aicore.30
+			}
+		}
+	}
+
+	convert_to = {
+		building_planetary_node_center_alpha_machine_dummy
+	}
+
+	on_destroy = {
+		planet = {
+			remove_planet_flag = governed_by_core
+			leader = {
+				if ={
+					limit = {
+						has_trait = leader_trait_aicore_alpha
+					}
+					kill_leader = {
+						show_notification = no
+					}
+				}
+			}
+		}
+	}	
+}

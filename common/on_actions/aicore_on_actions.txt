@@ -1,0 +1,31 @@
+#On war end ensure that:
+# 1 All AI Core leaders working on planets with special building
+# 2 AI Core leaders without assignment must disappear
+# 3 Planets with special buildings and without assigned AI Core leaders must now have one.
+#on_war_ended = {
+#	events = {
+#		aicore.99
+#	}
+#}
+
+on_planet_transfer = {
+	events = {
+		aicore.31
+		aicore.21
+		aicore.11
+		aicore.01
+	}
+}
+
+on_policy_changed = {
+	events = {
+		aicore.02
+	}
+}
+
+on_yearly_pulse_country = {
+	events = {
+		aicore.02
+		aicore.01
+	}
+}
