@@ -45,6 +45,7 @@ decision_aicore_upgrade_beta = {
 	effect = {
 		custom_tooltip = decision_aicore_upgrade_beta_effect_desc
 		hidden_effect = {
+			colony = { save_event_target_as = aicore_planetary_governing_node_planet }
 			remove_planet_flag = governed_by_core
 			leader = {
 				if ={
@@ -61,7 +62,6 @@ decision_aicore_upgrade_beta = {
 			add_building = building_planetary_node_center_beta
 
 			set_planet_flag = governed_by_core
-			save_event_target_as = aicore_planetary_governing_node_planet
 			owner = {
 				country_create_aicore_planetary_governing_node_beta = yes
 				country_event = {
@@ -126,6 +126,7 @@ decision_aicore_upgrade_alpha = {
 	effect = {
 		custom_tooltip = decision_aicore_upgrade_alpha_effect_desc
 		hidden_effect = {
+			colony = { save_event_target_as = aicore_planetary_governing_node_planet }
 			remove_planet_flag = governed_by_core
 			leader = {
 				if ={
@@ -148,7 +149,6 @@ decision_aicore_upgrade_alpha = {
 				add_building = building_planetary_node_center_alpha
 			}
 			set_planet_flag = governed_by_core
-			save_event_target_as = aicore_planetary_governing_node_planet
 			owner = {
 				country_create_aicore_planetary_governing_node_alpha = yes
 				country_event = {
